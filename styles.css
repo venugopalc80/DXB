@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f9f9f9;
+  color: #333;
+}
+header.hero {
+  background: url('hero.jpg') no-repeat center center/cover;
+  text-align: center;
+  color: white;
+  padding: 60px 20px;
+}
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #d4af37;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}
+.services {
+  display: flex;
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  flex: 1;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
